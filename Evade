@@ -1,0 +1,9 @@
+getgenv().Evade_Halloween = {
+    ["Autofarm"] = true,
+    ["ESP Npc and player"] = true,
+    ["Auto Avoid Nextbox"] = true,
+    ["Anti Afk"] = true,
+    ["Auto Reconnect"] = true,
+    ["Auto Enter Game When Dead"] = true
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/JustAScriptPanda/Games/refs/heads/main/Others%20Game/9872472334%20Halloween.lua"))()
